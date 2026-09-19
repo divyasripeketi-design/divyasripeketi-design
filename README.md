@@ -22,7 +22,6 @@ Computer Science Student • Aspiring Software Developer • Content Creator
 - 💻 Aspiring Software Developer
 - 🤖 Exploring AI & building real-world projects
 - 🌱 Currently learning **Java, Python, Flutter & Software Development**
-- 🎥 Content Creator
 - 🚀 Always excited to learn, build and experiment with technology
 
 ---
